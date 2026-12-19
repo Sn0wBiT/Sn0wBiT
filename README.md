@@ -1,29 +1,26 @@
-![👋 Hi, my name is ThienTD](https://thientd.dev/images/github-header-image.png)
+[![ThienTD · Senior Frontend Developer. A black cat and a cup of milk tea overlook the Saigon skyline at sunset.](./assets/saigon-rooftops.webp)](https://thientd.dev/)
 
-![Profile views](https://komarev.com/ghpvc/?username=sn0wBiT&label=Profile%20views&color=0e75b6&style=flat)
+<p align="center">
+  <a href="https://thientd.dev/"><strong>Portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/thientd/">LinkedIn</a> ·
+  <a href="mailto:me@thientd.dev">Email</a>
+</p>
 
-<div id="toc">
-  <ul align="center" style="list-style: none">
-    <summary>
-      <h1>
-        👋 Hi, my name is ThienTD
-      </h1>
-    </summary>
-  </ul>
-</div>
+## Hi, I’m Thien
 
-**<h3 align="left">Connect with me:</h3>** 
-<p align="left"><a href="https://www.linkedin.com/in/thientd" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a></p>
+I’m a senior frontend developer based in Ho Chi Minh City, Vietnam. I’ve spent over eight years building web apps, mostly with **React**, **Next.js**, and **TypeScript**. In my free time, I make games.
 
- **<h3 align="left">I am a passionate software developer from Vietnam with a deep love for gaming and making games.</h3>**
+### What I build at Navigos Group
 
-**<h3 align="left">Rapid Fire</h3>**
+- **[VietnamWorks](https://www.vietnamworks.com/)** — I updated My Profile and the jobseeker dashboard, moved the site to Next.js, and made search results and job details load faster.
+- **[Navigos Talent One](https://talent.navigos.vn/)** — I build the search, profile, and real-time chat features recruiters use to find and talk to candidates.
+- **[PageSpeed dashboard](https://thientd.dev/project/vietnamworks-page-speed-insights/)** — I built a tool that checks key pages every day so our team can spot slowdowns after a release.
 
-- 💬 Ask me about: **Lua, FiveM, RedM, TypeScript, ReactJS, NextJS, Strapi!**
-- 📂 Portfolio: **<a href="https://thientd.dev" target="_blank">https://thientd.dev</a>**
+### The cat and the milk tea
 
- **<h3 align="left">Skills</h3>**
+Both come from games you can play in your browser.
 
-<div style="display: flex; flex-wrap: wrap; gap: 4px; justify-content: left;"><img src="https://img.shields.io/badge/JavaScript-F7DF1C?logo=javascript&logoColor=white" height="28" alt="JavaScript" style="margin-right: 4px"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" height="28" alt="TypeScript" style="margin-right: 4px"> <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" height="28" alt="React" style="margin-right: 4px"> <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" height="28" alt="MySQL" style="margin-right: 4px"> <img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" height="28" alt="PHP" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white" height="28" alt="Lua" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" height="28" alt="Flutter" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" height="28" alt="Dart" style="margin-right: 4px"> <img src="https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white" height="28" alt="Unity" style="margin-right: 4px"></div>
+- **[Rooftop Cat](https://thientd.dev/)** — Jump across the rooftops of Saigon and collect glowing fish. Select **Play Rooftop Cat** on my portfolio to start.
+- **[Xe Trà Sữa](https://xe-tra-sua.web.app/)** — Run a Vietnamese milk tea cart. Stock up, learn recipes, and get each order right before your customers lose patience. [How I built it](https://thientd.dev/project/xe-tra-sua/)
 
-
+I also use **Lua**, **C#**, and **JavaScript** to build game interfaces, including a [FiveM inventory](https://thientd.dev/project/tpnrp-mod-inventory-system/) and a [RedM character creator](https://thientd.dev/project/redm-tpnrp-character-create/).
